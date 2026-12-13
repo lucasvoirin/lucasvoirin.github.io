@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Recherche on Blowfish</title>
+    <link>http://localhost:5001/fr/fr/research/</link>
+    <description>Recent content in Recherche on Blowfish</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>fr</language>
+    <copyright>© 2026 </copyright>
+    <lastBuildDate>Fri, 15 Nov 2024 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:5001/fr/fr/research/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Can LiDAR predict acoustic detection distance in heterogeneous forest environments?</title>
+      <link>http://localhost:5001/fr/fr/research/paper1/</link>
+      <pubDate>Fri, 15 Nov 2024 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:5001/fr/fr/research/paper1/</guid>
+      <description>The estimation of the distance at which an animal can be detected is important information in wildlife monitoring&amp;hellip;</description>
+      
+    </item>
+    
+  </channel>
+</rss>

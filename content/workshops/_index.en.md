@@ -1,0 +1,4 @@
+---
+title: "Workshops"
+cardView: false
+---

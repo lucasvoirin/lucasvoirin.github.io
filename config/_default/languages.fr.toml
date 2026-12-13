@@ -1,0 +1,30 @@
+disabled = false
+locale = "fr"
+label = "Français"
+weight = 1
+title = "Lucas Voirin"
+
+[params]
+  displayName = "Français"
+  isoCode = "fr"
+  rtl = false
+  dateFormat = "2 January 2006"
+  # logo = "img/logo.png"
+  # secondaryLogo = "img/secondary-logo.png"
+  # description = "My awesome website"
+  # copyright = "Copy, _right?_ :thinking_face:"
+
+
+[params.author]
+  name = "Lucas Voirin"
+  # email = "youremail@example.com"
+  image = "img/logo.png"
+  imageQuality = 96
+  # bio = "A little bit about you"
+  links = [
+    # { link = "https://link-to-some-website.com/" },
+    { bluesky = "https://bsky.app/profile/lucasvoirin.bsky.social" },
+    { github = "https://github.com/lucasvoirin" },
+    { orcid = "https://orcid.org/0000-0002-2077-2281" },
+  ]
+
