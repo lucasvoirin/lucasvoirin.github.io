@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lucasvoirin.github.io/sitemap.xml
