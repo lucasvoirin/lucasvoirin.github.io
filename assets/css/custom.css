@@ -3,3 +3,8 @@ img.logo {
   max-height: 2.5rem;
 }
 
+#main-content .prose p:has(> a[class~="rounded-xl"][class~="px-5"][class~="py-3"]) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
