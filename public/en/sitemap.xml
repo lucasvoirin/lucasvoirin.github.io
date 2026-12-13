@@ -3,63 +3,63 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <url>
-    <loc>http://localhost:1313/en/</loc>
+    <loc>http://localhost:6137/en/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="fr"
-      href="http://localhost:1313/fr/"
+      href="http://localhost:6137/fr/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="http://localhost:1313/en/"
+      href="http://localhost:6137/en/"
     />
   </url>
   <url>
-    <loc>http://localhost:1313/en/research/</loc>
+    <loc>http://localhost:6137/en/research/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="fr"
-      href="http://localhost:1313/fr/research/"
+      href="http://localhost:6137/fr/research/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="http://localhost:1313/en/research/"
+      href="http://localhost:6137/en/research/"
     />
   </url>
   <url>
-    <loc>http://localhost:1313/en/talks/</loc>
+    <loc>http://localhost:6137/en/talks/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="fr"
-      href="http://localhost:1313/fr/talks/"
+      href="http://localhost:6137/fr/talks/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="http://localhost:1313/en/talks/"
+      href="http://localhost:6137/en/talks/"
     />
   </url>
   <url>
-    <loc>http://localhost:1313/en/workshops/</loc>
+    <loc>http://localhost:6137/en/workshops/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
       rel="alternate"
       hreflang="fr"
-      href="http://localhost:1313/fr/workshops/"
+      href="http://localhost:6137/fr/workshops/"
     />
     <xhtml:link
       rel="alternate"
       hreflang="en"
-      href="http://localhost:1313/en/workshops/"
+      href="http://localhost:6137/en/workshops/"
     />
   </url>
 </urlset>

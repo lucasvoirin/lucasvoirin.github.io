@@ -2,99 +2,79 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Lucas Voirin</title>
-    <link>http://localhost:1313/fr/</link>
+    <link>http://localhost:6137/fr/</link>
     <description>Recent content on Lucas Voirin</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>fr</language>
     <copyright>[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) Lucas Voirin</copyright>
-    <lastBuildDate>Thu, 01 Jan 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/fr/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 01 Jan 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:6137/fr/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
       <title>Vraisemblablement...</title>
-      <link>http://localhost:1313/fr/posts/vraisemblance/</link>
+      <link>http://localhost:6137/fr/posts/vraisemblance/</link>
       <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/fr/posts/vraisemblance/</guid>
+      <guid>http://localhost:6137/fr/posts/vraisemblance/</guid>
       <description>Learn more about me and why I am starting this blog.</description>
-      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/fr/posts/vraisemblance/feature_vraisemblance.png" />
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:6137/fr/posts/vraisemblance/feature_vraisemblance.png" />
     </item>
     
     <item>
       <title>Installer R sur Debian</title>
-      <link>http://localhost:1313/fr/posts/installer-r-debian/</link>
+      <link>http://localhost:6137/fr/posts/installer-r-debian/</link>
       <pubDate>Sat, 01 Mar 2025 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/fr/posts/installer-r-debian/</guid>
+      <guid>http://localhost:6137/fr/posts/installer-r-debian/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Git et Github</title>
-      <link>http://localhost:1313/fr/posts/git-github/</link>
+      <link>http://localhost:6137/fr/posts/git-github/</link>
       <pubDate>Sat, 01 Feb 2025 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/fr/posts/git-github/</guid>
+      <guid>http://localhost:6137/fr/posts/git-github/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Essayer Linux</title>
-      <link>http://localhost:1313/fr/posts/essayer-linux/</link>
+      <link>http://localhost:6137/fr/posts/essayer-linux/</link>
       <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/fr/posts/essayer-linux/</guid>
+      <guid>http://localhost:6137/fr/posts/essayer-linux/</guid>
       <description></description>
-      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/fr/posts/essayer-linux/feature_distributions.png" />
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:6137/fr/posts/essayer-linux/feature_distributions.png" />
     </item>
     
     <item>
       <title>Can LiDAR predict acoustic detection distance in heterogeneous forest environments?</title>
-      <link>http://localhost:1313/fr/research/paper1/</link>
+      <link>http://localhost:6137/fr/research/paper1/</link>
       <pubDate>Fri, 15 Nov 2024 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/fr/research/paper1/</guid>
+      <guid>http://localhost:6137/fr/research/paper1/</guid>
       <description>The estimation of the distance at which an animal can be detected is important information in wildlife monitoring&amp;hellip;</description>
       
     </item>
     
     <item>
-      <title>Hello, Quarto</title>
-      <link>http://localhost:1313/fr/posts/article1/</link>
-      <pubDate>Fri, 06 Apr 2012 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/fr/posts/article1/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
       <title>Conférences</title>
-      <link>http://localhost:1313/fr/talks/</link>
+      <link>http://localhost:6137/fr/talks/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/fr/talks/</guid>
+      <guid>http://localhost:6137/fr/talks/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Le suivi acoustique passif de A à Z</title>
-      <link>http://localhost:1313/fr/workshops/pam/</link>
+      <link>http://localhost:6137/fr/workshops/pam/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/fr/workshops/pam/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>Qui est vraiment le test t : enquête et révélations</title>
-      <link>http://localhost:1313/fr/posts/bayes-t-test/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/fr/posts/bayes-t-test/</guid>
+      <guid>http://localhost:6137/fr/workshops/pam/</guid>
       <description></description>
       
     </item>

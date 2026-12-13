@@ -2,71 +2,51 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Lucas Voirin</title>
-    <link>http://localhost:1313/fr/posts/</link>
+    <link>http://localhost:6137/fr/posts/</link>
     <description>Recent content on Lucas Voirin</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>fr</language>
     <copyright>[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) Lucas Voirin</copyright>
-    <lastBuildDate>Thu, 01 Jan 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/fr/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 01 Jan 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:6137/fr/posts/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
       <title>Vraisemblablement...</title>
-      <link>http://localhost:1313/fr/posts/vraisemblance/</link>
+      <link>http://localhost:6137/fr/posts/vraisemblance/</link>
       <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/fr/posts/vraisemblance/</guid>
+      <guid>http://localhost:6137/fr/posts/vraisemblance/</guid>
       <description>Learn more about me and why I am starting this blog.</description>
-      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/fr/posts/vraisemblance/feature_vraisemblance.png" />
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:6137/fr/posts/vraisemblance/feature_vraisemblance.png" />
     </item>
     
     <item>
       <title>Installer R sur Debian</title>
-      <link>http://localhost:1313/fr/posts/installer-r-debian/</link>
+      <link>http://localhost:6137/fr/posts/installer-r-debian/</link>
       <pubDate>Sat, 01 Mar 2025 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/fr/posts/installer-r-debian/</guid>
+      <guid>http://localhost:6137/fr/posts/installer-r-debian/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Git et Github</title>
-      <link>http://localhost:1313/fr/posts/git-github/</link>
+      <link>http://localhost:6137/fr/posts/git-github/</link>
       <pubDate>Sat, 01 Feb 2025 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/fr/posts/git-github/</guid>
+      <guid>http://localhost:6137/fr/posts/git-github/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Essayer Linux</title>
-      <link>http://localhost:1313/fr/posts/essayer-linux/</link>
+      <link>http://localhost:6137/fr/posts/essayer-linux/</link>
       <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/fr/posts/essayer-linux/</guid>
+      <guid>http://localhost:6137/fr/posts/essayer-linux/</guid>
       <description></description>
-      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/fr/posts/essayer-linux/feature_distributions.png" />
-    </item>
-    
-    <item>
-      <title>Hello, Quarto</title>
-      <link>http://localhost:1313/fr/posts/article1/</link>
-      <pubDate>Fri, 06 Apr 2012 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/fr/posts/article1/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>Qui est vraiment le test t : enquête et révélations</title>
-      <link>http://localhost:1313/fr/posts/bayes-t-test/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/fr/posts/bayes-t-test/</guid>
-      <description></description>
-      
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:6137/fr/posts/essayer-linux/feature_distributions.png" />
     </item>
     
   </channel>

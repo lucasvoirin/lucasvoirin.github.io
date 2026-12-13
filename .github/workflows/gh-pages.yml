@@ -25,7 +25,9 @@ jobs:
           hugo-version: "latest"
 
       - name: Build
-        run: hugo --minify
+        run: |
+          hugo --minify
+          cp public/fr/404.html public/404.html
 
       - name: Deploy
         uses: peaceiris/actions-gh-pages@v3
